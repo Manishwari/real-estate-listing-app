@@ -1,0 +1,282 @@
+[
+  {
+    "id": "EL-1001",
+    "name": "Whitfield Residency",
+    "type": "Apartment",
+    "price": 6500000,
+    "city": "Hyderabad",
+    "location": "Jubilee Hills, Hyderabad",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "area": 1850,
+    "listedOn": "2026-06-28",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=900&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&q=80",
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200&q=80",
+      "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?w=1200&q=80"
+    ],
+    "description": "A sunlit corner apartment on the ninth floor with wraparound balconies overlooking the Jubilee Hills skyline. Recently renovated with engineered oak flooring and a chef's kitchen island.",
+    "amenities": ["24/7 Security", "Covered Parking", "Gymnasium", "Power Backup", "Children's Play Area", "Lift"]
+  },
+  {
+    "id": "EL-1002",
+    "name": "Cedar Grove Villa",
+    "type": "Villa",
+    "price": 18500000,
+    "city": "Bengaluru",
+    "location": "Whitefield, Bengaluru",
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "area": 3600,
+    "listedOn": "2026-07-02",
+    "image": "https://images.unsplash.com/photo-1613977257363-707ba9348227?w=900&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1613977257363-707ba9348227?w=1200&q=80",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80"
+    ],
+    "description": "An architect-designed villa set behind a private hedge, with a landscaped courtyard, home office wing, and a rooftop deck built for evening gatherings.",
+    "amenities": ["Private Garden", "Swimming Pool", "Covered Parking (3 cars)", "Home Theatre", "Solar Panels", "Servant Quarters"]
+  },
+  {
+    "id": "EL-1003",
+    "name": "Marbury Court",
+    "type": "Independent House",
+    "price": 9200000,
+    "city": "Pune",
+    "location": "Kothrud, Pune",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 2100,
+    "listedOn": "2026-06-15",
+    "image": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=900&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1200&q=80",
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=1200&q=80"
+    ],
+    "description": "A two-storey independent house on a quiet cul-de-sac, five minutes from the main market. Includes a separate entrance for the ground-floor study, ideal for a home practice.",
+    "amenities": ["Terrace Access", "Borewell", "Covered Parking", "Modular Kitchen", "Security Cabin"]
+  },
+  {
+    "id": "EL-1004",
+    "name": "The Analog Loft",
+    "type": "Apartment",
+    "price": 4200000,
+    "city": "Pune",
+    "location": "Baner, Pune",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 1150,
+    "listedOn": "2026-05-30",
+    "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=900&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200&q=80",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1200&q=80",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1200&q=80"
+    ],
+    "description": "A compact, light-filled loft with exposed brick and a mezzanine study nook. Walking distance to the tech corridor and weekend farmers' market.",
+    "amenities": ["Gymnasium", "Rooftop Lounge", "Lift", "Power Backup", "Bicycle Storage"]
+  },
+  {
+    "id": "EL-1005",
+    "name": "Somerset Commercial Plaza",
+    "type": "Commercial",
+    "price": 32000000,
+    "city": "Mumbai",
+    "location": "Andheri East, Mumbai",
+    "bedrooms": 0,
+    "bathrooms": 4,
+    "area": 5200,
+    "listedOn": "2026-06-05",
+    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=80",
+      "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1200&q=80",
+      "https://images.unsplash.com/photo-1524230572899-a752b3835840?w=1200&q=80"
+    ],
+    "description": "A full-floor commercial unit in a Grade-A business park, fitted out with raised flooring and central HVAC — ready for immediate fit-out or lease-back.",
+    "amenities": ["Central AC", "Freight Lift", "24/7 Security", "Cafeteria", "Visitor Parking", "Fire Safety Systems"]
+  },
+  {
+    "id": "EL-1006",
+    "name": "Harrow Garden Flats",
+    "type": "Apartment",
+    "price": 5100000,
+    "city": "Hyderabad",
+    "location": "Kondapur, Hyderabad",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 1280,
+    "listedOn": "2026-06-20",
+    "image": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=900&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&q=80",
+      "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=1200&q=80",
+      "https://images.unsplash.com/photo-1502672023488-70e25813eb80?w=1200&q=80"
+    ],
+    "description": "A garden-facing second-floor flat in a well-maintained community, with a dedicated balcony for morning coffee and a short walk to the metro.",
+    "amenities": ["Garden View", "Covered Parking", "Lift", "Power Backup", "Clubhouse"]
+  },
+  {
+    "id": "EL-1007",
+    "name": "Ridgeline Villa Estate",
+    "type": "Villa",
+    "price": 24500000,
+    "city": "Bengaluru",
+    "location": "Sarjapur Road, Bengaluru",
+    "bedrooms": 5,
+    "bathrooms": 5,
+    "area": 4200,
+    "listedOn": "2026-07-05",
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=1200&q=80"
+    ],
+    "description": "A gated-community villa with double-height living spaces, a private lift, and a landscaped lawn that backs onto a protected green belt.",
+    "amenities": ["Private Lift", "Swimming Pool", "Landscaped Lawn", "Home Automation", "Covered Parking (4 cars)", "Clubhouse Access"]
+  },
+  {
+    "id": "EL-1008",
+    "name": "Bellmont Studio Suites",
+    "type": "Apartment",
+    "price": 2800000,
+    "city": "Chennai",
+    "location": "Velachery, Chennai",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 620,
+    "listedOn": "2026-07-08",
+    "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=900&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200&q=80",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200&q=80",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1200&q=80"
+    ],
+    "description": "A first-time buyer's studio near the IT corridor, with fitted storage throughout and a compact balcony. Ideal as a rental yield property.",
+    "amenities": ["Lift", "Power Backup", "Covered Parking", "Intercom"]
+  },
+  {
+    "id": "EL-1009",
+    "name": "Oakfield Independent Bungalow",
+    "type": "Independent House",
+    "price": 11800000,
+    "city": "Chennai",
+    "location": "Adyar, Chennai",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "area": 2400,
+    "listedOn": "2026-06-01",
+    "image": "https://images.unsplash.com/photo-1523217582562-09d0def993a6?w=900&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1523217582562-09d0def993a6?w=1200&q=80",
+      "https://images.unsplash.com/photo-1613545325278-f24b0cae1224?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=1200&q=80"
+    ],
+    "description": "A classic Adyar bungalow with a mature front garden and original teak fittings, recently rewired and re-plumbed while preserving its period character.",
+    "amenities": ["Private Garden", "Covered Parking", "Borewell", "Servant Quarters", "Terrace"]
+  },
+  {
+    "id": "EL-1010",
+    "name": "Northgate Business Center",
+    "type": "Commercial",
+    "price": 15600000,
+    "city": "Pune",
+    "location": "Hinjewadi, Pune",
+    "bedrooms": 0,
+    "bathrooms": 2,
+    "area": 2800,
+    "listedOn": "2026-05-22",
+    "image": "https://images.unsplash.com/photo-1541746972996-4e0b0f43e02a?w=900&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1541746972996-4e0b0f43e02a?w=1200&q=80",
+      "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1200&q=80",
+      "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=1200&q=80"
+    ],
+    "description": "A ground-floor office unit facing the main road in Hinjewadi Phase 1, with glass frontage and pre-installed server room wiring.",
+    "amenities": ["Central AC", "24/7 Security", "Visitor Parking", "Generator Backup", "Server Room"]
+  },
+  {
+    "id": "EL-1011",
+    "name": "The Willowmere Flat",
+    "type": "Apartment",
+    "price": 7300000,
+    "city": "Mumbai",
+    "location": "Powai, Mumbai",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 1420,
+    "listedOn": "2026-06-25",
+    "image": "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?w=900&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?w=1200&q=80",
+      "https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?w=1200&q=80",
+      "https://images.unsplash.com/photo-1560184897-ae75f418493e?w=1200&q=80"
+    ],
+    "description": "A lakeside apartment with unobstructed Powai lake views from the living room, in a society known for its landscaped central courtyard.",
+    "amenities": ["Lake View", "Swimming Pool", "Gymnasium", "Covered Parking", "Lift", "Clubhouse"]
+  },
+  {
+    "id": "EL-1012",
+    "name": "Fenwick 4BHK Penthouse",
+    "type": "Apartment",
+    "price": 21000000,
+    "city": "Hyderabad",
+    "location": "Banjara Hills, Hyderabad",
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "area": 3100,
+    "listedOn": "2026-07-01",
+    "image": "https://images.unsplash.com/photo-1600566752229-250ed79470f8?w=900&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1600566752229-250ed79470f8?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&q=80"
+    ],
+    "description": "A duplex penthouse with a private terrace and plunge pool, topping a boutique low-rise in the heart of Banjara Hills.",
+    "amenities": ["Private Terrace", "Plunge Pool", "Home Automation", "Covered Parking (2 cars)", "Private Lift Access"]
+  },
+  {
+    "id": "EL-1013",
+    "name": "Cobblestone Row House",
+    "type": "Independent House",
+    "price": 6900000,
+    "city": "Bengaluru",
+    "location": "Jayanagar, Bengaluru",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 1600,
+    "listedOn": "2026-06-10",
+    "image": "https://images.unsplash.com/photo-1605146769289-440113cc3d00?w=900&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1605146769289-440113cc3d00?w=1200&q=80",
+      "https://images.unsplash.com/photo-1598228723793-52759bba239c?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=1200&q=80"
+    ],
+    "description": "A row house on a tree-lined Jayanagar street, with a small front porch and an internal staircase leading to a sunny roof terrace.",
+    "amenities": ["Terrace", "Covered Parking", "Borewell", "Modular Kitchen"]
+  },
+  {
+    "id": "EL-1014",
+    "name": "Pinehaven 1BHK",
+    "type": "Apartment",
+    "price": 3400000,
+    "city": "Chennai",
+    "location": "Anna Nagar, Chennai",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 750,
+    "listedOn": "2026-06-18",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=900&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1200&q=80",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1200&q=80",
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200&q=80"
+    ],
+    "description": "A neat one-bedroom unit in a settled Anna Nagar block, close to schools and the metro station, with a dedicated two-wheeler parking bay.",
+    "amenities": ["Covered Parking", "Lift", "Power Backup", "Intercom", "Water Softener"]
+  }
+]

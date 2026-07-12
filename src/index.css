@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ledger-bg text-ledger-navy font-body antialiased transition-colors duration-300;
+  }
+  html.dark body {
+    @apply bg-ledger-bgDark text-ledger-bg;
+  }
+  ::selection {
+    @apply bg-ledger-gold/30;
+  }
+  *:focus-visible {
+    outline: 2px solid #B8935A;
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .eyebrow {
+    @apply font-mono text-[11px] tracking-[0.18em] uppercase text-ledger-gold;
+  }
+  .card-surface {
+    @apply bg-white dark:bg-ledger-navyLight border border-ledger-line dark:border-ledger-lineDark;
+  }
+  .fade-up {
+    animation: fadeUp 0.5s ease both;
+  }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .fade-up { animation: none; }
+    html { scroll-behavior: auto; }
+  }
+}
