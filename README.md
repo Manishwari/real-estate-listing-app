@@ -4,8 +4,8 @@ A responsive real estate listing web app built with **React 18 + Vite + Tailwind
 Built as a technical assessment submission.
 
 ## Live Demo / Repo
-- GitHub: _add your repo link here_
-- Live URL: _add your deployed URL here_
+- GitHub: https://github.com/Manishwari/real-estate-listing-app
+- Live URL: https://real-estate-listing-app-tau.vercel.app
 
 ## Features (maps to assessment requirements)
 
